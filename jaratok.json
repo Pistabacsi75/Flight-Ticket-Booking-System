@@ -1,0 +1,26 @@
+[
+  {
+    "jaratszam": "H115",
+    "indulasi_hely": "Budapest",
+    "celallomas": "Debrecen",
+    "jegyar": 16800,
+    "tipus": "Belföldi",
+    "indulas": "2026-05-06T08:20"
+  },
+  {
+    "jaratszam": "H248",
+    "indulasi_hely": "Budapest",
+    "celallomas": "Siófok",
+    "jegyar": 14200,
+    "tipus": "Belföldi",
+    "indulas": "2026-05-09T11:45"
+  },
+  {
+    "jaratszam": "K372",
+    "indulasi_hely": "Budapest",
+    "celallomas": "Párizs",
+    "jegyar": 63500,
+    "tipus": "Nemzetközi",
+    "indulas": "2026-05-13T16:10"
+  }
+]
